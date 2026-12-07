@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+  href="https://fonts.googleapis.com/css2?family=Advent+Pro:wght@300;400&family=Fuggles&family=Open+Sans+Condensed:wght@300&display=swap"
+  rel="stylesheet"
+/>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>quinet — UX/UI-дизайнер</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="sparkles-layer" aria-hidden="true"></div>
+  <header class="header container">
+    <a href="#" class="logo">quinet</a>
+    <nav class="nav">
+      <a href="#about">обо мне</a>
+      <a href="#projects">проекты</a>
+      <a href="#skills">навыки</a>
+      <a href="#contacts">контакты</a>
+    </nav>
+  </header>
+
+<main class="container">
+    <!-- Обо мне + три вертикальных фото с двойными разделителями -->
+    <section id="about" class="hero">
+      <div class="hero-gallery">
+        <div class="hero-item hero-item--1">
+          <img src="assets/image 5.png" alt="" />
+        </div>
+        <span class="divider divider--1" aria-hidden="true"></span>
+        <div class="hero-item hero-item--2">
+          <img src="assets/image 6.png" alt="" />
+        </div>
+        <span class="divider divider--2" aria-hidden="true"></span>
+        <div class="hero-item hero-item--3">
+          <img src="assets/image 7.png" alt="" />
+        </div>
+      </div>
+
+      <div class="hero-text">
+        <h1>Оксана Кочнова / UX/UI-дизайнер</h1>
+        <p>
+          Привет, я Оксана — UX/UI-дизайнер, учусь на 4 курсе IT-направления.
+          Создаю адаптивные сайты и мобильные приложения с нуля: прорабатываю
+          User Flow, собираю интерактивные прототипы, базовые дизайн-системы и
+          умею сама переносить макеты в код. За плечами — производственные
+          практики, командная работа и защита проектных решений.
+        </p>
+        <p class="hero-tags">
+          UX/UI · Веб и мобайл · 3D &amp; Motion ·<br />
+          Фронтенд-верстка
+        </p>
+      </div>
+    </section>
+
+    <!-- Проекты -->
+    <section id="projects" class="section">
+      <div class="projects-header">
+        <h2 class="section-title">Проекты</h2>
+        <div class="carousel-controls">
+          <button type="button" class="carousel-btn" id="projPrev" aria-label="Предыдущие проекты">
+            ←
+          </button>
+          <button type="button" class="carousel-btn" id="projNext" aria-label="Следующие проекты">
+            →
+          </button>
+        </div>
+      </div>
+
+      <div class="projects-carousel" id="projectsCarousel">
+        <article class="project-card">
+          <img src="assets/proj1.png" alt="My dogs" />
+          <h3>My dogs</h3>
+          <p>ежедневник для владельцев собак</p>
+        </article>
+
+        <article class="project-card">
+          <img src="assets/proj2.png" alt="сайт-газета Вестник Марьинграда" />
+          <h3>сайт-газета Вестник Марьинграда</h3>
+          <p>Интерактивный веб-лонгрид в стилистике дореволюционной газеты</p>
+        </article>
+
+        <article class="project-card">
+          <img src="assets/proj3.png" alt="Лес НХП" />
+          <h3>Лес НХП</h3>
+          <p>детализированная сцена лесной опушки НХП</p>
+        </article>
+
+        <article class="project-card">
+          <img src="assets/proj4.png" alt="Предметное 3д" />
+          <h3>Предметное 3д</h3>
+          <p>Предметная визуализация и Интерьер</p>
+        </article>
+
+        <article class="project-card">
+          <img src="assets/proj5.png" alt="Драфт локаций" />
+          <h3>Драфт локаций</h3>
+          <p>Модульный набор для прототипирования локации (Blockout)</p>
+        </article>
+
+        <article class="project-card">
+          <img src="assets/proj6.png" alt="Зефирка ~ Ириска" />
+          <h3>Зефирка ~ Ириска</h3>
+          <p>2D-игра на Processing</p>
+        </article>
+
+        <article class="project-card">
+          <img src="assets/proj7.png" alt="Cat game" />
+          <h3>Cat game</h3>
+          <p>3D-игра на Unity</p>
+        </article>
+
+        <article class="project-card">
+          <img src="assets/proj8.png" alt="Анимация главного экрана" />
+          <h3>Анимация главного экрана</h3>
+          <p>Анимация главного экрана для платформы «Мирера»</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Арт-архив -->
+    <section id="art" class="section">
+      <div class="projects-header">
+        <h2 class="section-title">Арт-архив</h2>
+        <div class="carousel-controls">
+          <button type="button" class="carousel-btn" id="artPrev" aria-label="Предыдущие арты">
+            ←
+          </button>
+          <button type="button" class="carousel-btn" id="artNext" aria-label="Следующие арты">
+            →
+          </button>
+        </div>
+      </div>
+
+      <div class="art-carousel" id="artCarousel">
+        <div class="art-grid">
+          <div class="art-row art-row--top">
+            <img src="assets/art1.png" alt="Арт 1" />
+            <img src="assets/art2.png" alt="Арт 2" />
+            <img src="assets/art3.png" alt="Арт 3" />
+            <img src="assets/art4.png" alt="Арт 4" />
+          </div>
+          <div class="art-row art-row--bottom">
+            <img src="assets/art5.png" alt="Арт 5" />
+            <img src="assets/art6.png" alt="Арт 6" />
+            <img src="assets/art7.png" alt="Арт 7" />
+            <img src="assets/art8.png" alt="Арт 8" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Навыки -->
+    <section id="skills" class="section">
+      <h2 class="section-title">Навыки</h2>
+      <div class="skills-box">
+        <ul class="skills-list">
+          <li>Адаптивный веб-дизайн и мобильные интерфейсы</li>
+          <li>Создание интерактивных прототипов</li>
+          <li>Сборка компонентов и базовых дизайн-систем</li>
+          <li>Проектирование пользовательских сценариев (User Flow) и вайрфреймов</li>
+        </ul>
+
+        <div class="tools-card">
+          <img src="assets/skills.png" alt="Инструменты: Figma, Procreate, Photoshop, VS Code" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contacts" class="section">
+      <h2 class="section-title">Контакты</h2>
+      <div class="contacts-card">
+        <div class="contacts-info">
+          <p class="contacts-heading">Telegram Vk почта</p>
+          <p>
+            telegram:@quinet_360<br />
+            vk:quinet66<br />
+            +7 962 515-6025<br />
+            oksana.kochnova@gmail.com
+          </p>
+        </div>
+
+        <div class="contacts-qr">
+          <div class="qr-item">
+            <img src="assets/qr1.png" alt="QR-код контакта 1" />
+          </div>
+          <div class="qr-item">
+            <img src="assets/qr2.png" alt="QR-код Telegram @quinet_360" />
+            
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
